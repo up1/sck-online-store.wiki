@@ -27,3 +27,17 @@ $docker compose build thirdparty
 $docker compose up -d thirdparty
 $docker compose ps
 ```
+
+## 5. Store web
+```
+$docker compose build store-web
+$docker compose up -d store-web
+$docker compose ps
+```
+
+## 6. Web server as NGINX
+```
+$docker compose build nginx
+$docker compose up -d nginx
+$docker compose ps
+```
