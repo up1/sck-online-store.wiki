@@ -6,3 +6,24 @@
 $docker compose up -d db
 $docker compose ps
 ```
+
+## 2. Stort service
+```
+$docker compose build store-service
+$docker compose up -d store-service
+$docker compose ps
+```
+
+## 3. Point service
+```
+$docker compose build point-service
+$docker compose up -d point-service
+$docker compose ps
+```
+
+## 4. Thirdparty service
+```
+$docker compose build thirdparty
+$docker compose up -d thirdparty
+$docker compose ps
+```
