@@ -46,19 +46,7 @@ Add dashboard to Grafana
 * [MySQL Exporter Quickstart and Dashboard](https://grafana.com/grafana/dashboards/14057-mysql/)
 
 
-## 4. Monitoring of Store service
-* Develop with Go + Gin framework
-  * [Gin metric](https://github.com/penglongli/gin-metrics)
-* Metric of service
-  * http://localhost:8000/metrics
-* Grafana dashboard
-  * [Go gin metric](https://github.com/penglongli/gin-metrics/tree/master/grafana)
-
-```
-```
-
-
-## 5. Monitoring of Server or Node
+## 4. Monitoring of Server or Node
 * [Node exporter](https://github.com/prometheus/node_exporter)
 * [Prometheus](https://prometheus.io/)
 * [Grafana](https://grafana.com/)
@@ -70,6 +58,15 @@ $docker compose up -d node_exporter
 
 URL of node metric
 * http://localhost:9100/
+
+## 5. Monitoring of Store service
+* Develop with Go + Gin framework
+  * [Gin metric](https://github.com/penglongli/gin-metrics)
+* Metric of service
+  * http://localhost:8000/metrics
+* Grafana dashboard
+  * [Go gin metric](https://github.com/penglongli/gin-metrics/tree/master/grafana)
+
 
 
 
