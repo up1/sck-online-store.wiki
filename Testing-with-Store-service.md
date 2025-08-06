@@ -68,7 +68,38 @@ URL of node metric
   * [Go gin metric](https://github.com/penglongli/gin-metrics/tree/master/grafana)
 
 
+## 6. Try to explain and analyze SQL query
+```
+SELECT count(*) FROM store.products;
 
+SELECT id,product_name,product_price,image_url 
+FROM store.products 
+WHERE product_name like '%bal%'
+LIMIT 0 OFFSET 10;
+
+EXPLAIN SELECT id,product_name,product_price,image_url 
+FROM store.products 
+WHERE product_name like '%bal%'
+LIMIT 0 OFFSET 10;
+
+```
+
+### Add 10,000 rows into products table
+```
+INSERT INTO store.products (product_name, product_brand, stock, product_price, image_url)
+SELECT
+    CONCAT('Product ', LPAD(FLOOR(RAND() * 1000000), 6, '0')),
+    CONCAT('Brand ', LPAD(FLOOR(RAND() * 1000), 3, '0')),
+    FLOOR(RAND() * 1000),
+    ROUND(RAND() * 100, 2),
+    CONCAT('https://example.com/images/product_', LPAD(FLOOR(RAND() * 1000000), 6, '0'), '.jpg')
+FROM
+    (SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9 UNION ALL SELECT 10) AS a,
+    (SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9 UNION ALL SELECT 10) AS b,
+    (SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9 UNION ALL SELECT 10) AS c,
+    (SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9 UNION ALL SELECT 10) AS d
+LIMIT 10000;  
+```
 
 
 
