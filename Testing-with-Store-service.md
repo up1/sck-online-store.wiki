@@ -46,4 +46,20 @@ Add dashboard to Grafana
 * [MySQL Exporter Quickstart and Dashboard](https://grafana.com/grafana/dashboards/14057-mysql/)
 
 
+## 4. Monitoring of Store service
+
+
+## 5. Monitoring of Server or Node
+* [Node exporter](https://github.com/prometheus/node_exporter)
+* [Prometheus](https://prometheus.io/)
+* [Grafana](https://grafana.com/)
+
+```
+$docker compose up -d node_exporter
+```
+
+URL of node metric
+* http://localhost:9100/
+
+
 
