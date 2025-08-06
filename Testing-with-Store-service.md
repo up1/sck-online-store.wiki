@@ -47,6 +47,15 @@ Add dashboard to Grafana
 
 
 ## 4. Monitoring of Store service
+* Develop with Go + Gin framework
+  * [Gin metric](https://github.com/penglongli/gin-metrics)
+* Metric of service
+  * http://localhost:8000/metrics
+* Grafana dashboard
+  * [Go gin metric](https://github.com/penglongli/gin-metrics/tree/master/grafana)
+
+```
+```
 
 
 ## 5. Monitoring of Server or Node
