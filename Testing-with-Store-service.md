@@ -17,7 +17,7 @@ $docker compose up -d store-service
 * [Prometheus](https://prometheus.io/)
 * [Grafana](https://grafana.com/)
 
-3.1 MySQL exporter
+### 3.1 MySQL exporter
 ```
 $docker compose up -d mysql-exporter
 ```
@@ -25,7 +25,7 @@ $docker compose up -d mysql-exporter
 URL of database metric
 * http://localhost:9104
 
-3.2 Prometheus
+### 3.2 Prometheus
 ```
 $docker compose up -d prometheus
 ```
@@ -33,5 +33,13 @@ $docker compose up -d prometheus
 URL of prometheus server
 * http://localhost:9090
   * Go to menu Status => Targets health
+
+### 3.3 Grafana
+```
+$docker compose up -d grafana
+```
+
+URL of grafana server
+* http://localhost:3000/
 
 
