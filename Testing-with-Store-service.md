@@ -53,6 +53,7 @@ Add dashboard to Grafana
 * [Node exporter](https://github.com/prometheus/node_exporter)
 * [Prometheus](https://prometheus.io/)
 * [Grafana](https://grafana.com/)
+  * [Node Exporter Full](https://grafana.com/grafana/dashboards/1860-node-exporter-full/)
 
 ```
 $docker compose up -d node_exporter
@@ -60,6 +61,8 @@ $docker compose up -d node_exporter
 
 URL of node metric
 * http://localhost:9100/
+
+
 
 
 
