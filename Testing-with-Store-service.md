@@ -75,12 +75,12 @@ SELECT count(*) FROM store.products;
 SELECT id,product_name,product_price,image_url 
 FROM store.products 
 WHERE product_name like '%bal%'
-LIMIT 0 OFFSET 10;
+LIMIT 100 OFFSET 0;
 
 EXPLAIN SELECT id,product_name,product_price,image_url 
 FROM store.products 
 WHERE product_name like '%bal%'
-LIMIT 0 OFFSET 10;
+LIMIT 100 OFFSET 0;
 
 ```
 
