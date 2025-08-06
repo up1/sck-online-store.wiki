@@ -42,4 +42,7 @@ $docker compose up -d grafana
 URL of grafana server
 * http://localhost:3000/
 
+Add dashboard to Grafana
+* [MySQL Exporter Quickstart and Dashboard](https://grafana.com/grafana/dashboards/14057-mysql/)
+
 
